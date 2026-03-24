@@ -15,4 +15,3 @@ Construir uma base sólida para aprender linguagens como C# e JavaScript.
 
 ## Tecnologias
 - C#
-- JavaScript (opcional)
